@@ -1,0 +1,14 @@
+App(
+    appid="shqipe_keys",
+    name="Quick Keys",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="shqipe_keys_app",
+    requires=["gui", "storage", "dialogs"],
+    stack_size=4 * 1024,
+    fap_category="Main",
+    fap_icon="images/keys_10px.png",
+    fap_icon_assets="images",
+    fap_version="1.1",
+    fap_author="@ardittirana",
+    fap_description="Five buttons, each opens one saved remote, signal, card or key in its own app",
+)

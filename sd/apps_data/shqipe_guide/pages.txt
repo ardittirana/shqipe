@@ -1,0 +1,75 @@
+# Welcome to SHQIPE
+Six apps for Flipper Zero.
+Albania and Kosovo
+by @ardittirana
+
+Up and Down scroll this page. Left and Right move one full page. Back returns to the chapters.
+
+# First steps
+Open Home in Apps > Main. Use the arrows to select a tile and OK to open it.
+Back returns to the grid. Press Back again to leave.
+
+# Find an app
+Hold OK on the grid to open All Apps.
+Left and Right jump between first letters. Up and Down move one row. OK opens your selection.
+
+# Favorites
+Hold OK on an app to pin or unpin it.
+Open the star on the grid to see Favorites and recent launches.
+Choose Pin a file to add one of your saved files.
+
+# My Things
+Start in Favorites and open My Things. Hold Right to scan the card again.
+Back cancels a scan.
+Opening a saved item starts the app that handles that type of file.
+
+# Quick Keys
+Each page has five shortcuts. Press a direction or OK to open one.
+Hold that button to assign a different file or clear it.
+Hold Back to cycle through four pages. Tap Back to exit.
+
+# Calendar
+Left and Right move by day. Up and Down move by week.
+Hold Left or Right to change month.
+Hold OK to return to today.
+
+# National days
+Press OK on the month view to see national days in Albania and Kosovo.
+Pick a date with Up or Down and press OK to jump to it.
+
+# Country setup
+Open Apps > Settings > Country. A configured device shows its region.
+If your region is missing, pick the first letter of your current location. Choose the full name.
+Check your choice before pressing Right to apply and restart. Back cancels.
+
+# Region help
+Only select the country where you are now.
+If it is missing, or you have moved, use the official region update in qFlipper. Back up before updating your firmware.
+The region setting does not activate a transmitter. Use only supported devices and follow local rules.
+
+# Device Check
+Open Apps > Tools > Device Check.
+Press OK to begin. OK confirms a step, Left marks a problem and Right skips it.
+Back returns to the last step. Hold Back to exit.
+
+# Check report
+A completed test saves the result on your card in apps_data/shqipe_check/report.txt.
+Check the date before relying on an old result.
+
+# Card and catalog
+An app can appear in the Apps browser before Home knows about it.
+Rebuild the Home catalog on a computer after adding or moving apps. Use the full apps folder as the source.
+
+# Missing files
+If an app is missing, check the card and the app's original folder.
+If a saved item moved, use My Things to rescan. Reassign any shortcuts pointing to its old location.
+
+# Updating apps
+Back up your card first. Exit open apps.
+Merge only the supplied app and text files with the existing card folders. Keep personal files, shortcuts and settings.
+Power off before moving the card to a reader.
+
+# About
+SHQIPE Apps 1.0.1
+Created by @ardittirana
+github.com/ardittirana/shqipe

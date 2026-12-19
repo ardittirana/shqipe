@@ -1,0 +1,13 @@
+App(
+    appid="shqipe_country",
+    name="Country",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="shqipe_country_app",
+    requires=["gui", "storage", "dialogs", "power"],
+    stack_size=4 * 1024,
+    fap_category="Settings",
+    fap_icon="images/eagle_10px.png",
+    fap_version="1.0",
+    fap_author="@ardittirana",
+    fap_description="Choose your current country to set up a missing Sub-GHz region",
+)

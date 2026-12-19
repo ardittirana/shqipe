@@ -1,0 +1,14 @@
+Hold OK on Home to find an app
+Hold OK in a list to pin a favorite
+Back returns to the tile grid
+Left and Right jump by letter in Find
+Look for My Things under Favorites
+Hold Right in My Things to rescan
+Hold Back to switch Quick Keys pages
+Hold a shortcut to change its file
+Hold OK in Calendar to return to today
+OK in Calendar opens national days
+Hold Left in Calendar for last month
+Country shows the active region
+Back up the card before updating
+Guide remembers your place

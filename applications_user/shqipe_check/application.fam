@@ -1,0 +1,13 @@
+App(
+    appid="shqipe_check",
+    name="Device Check",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="shqipe_check_app",
+    requires=["gui", "storage", "notification", "power"],
+    stack_size=4 * 1024,
+    fap_category="Tools",
+    fap_icon="images/check_10px.png",
+    fap_version="1.1",
+    fap_author="@ardittirana",
+    fap_description="Guided self-test: buttons, screen, vibration, light, sound, battery and card",
+)

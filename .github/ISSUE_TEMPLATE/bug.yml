@@ -1,0 +1,23 @@
+name: Report a bug
+description: Help reproduce a problem in one of the six apps.
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options: [Home, Quick Keys, Country, Guide, Calendar, Device Check, Catalog builder]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App and firmware versions
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and result
+      description: Include where you launched the app, expected behavior, and the message shown. Remove personal data and identifiers.
+    validations:
+      required: true

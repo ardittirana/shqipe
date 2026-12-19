@@ -1,0 +1,14 @@
+App(
+    appid="shqipe_home",
+    name="Home",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="shqipe_home_app",
+    requires=["gui", "storage", "dialogs"],
+    stack_size=4 * 1024,
+    fap_category="Main",
+    fap_icon="images/home_10px.png",
+    fap_icon_assets="images",
+    fap_version="1.1",
+    fap_author="@ardittirana",
+    fap_description="Home dashboard: every app in clear groups, favorites and recent apps",
+)
